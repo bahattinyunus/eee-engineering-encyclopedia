@@ -4,9 +4,6 @@
 
 # ⚡ EEE-Encyclopedia
 
-> *“İnsan bu dünyaya ilim ve dua vasıtasıyla tekemmül etmek için gelmiştir.”*  
-> — **Bediüzzaman Said Nursî**
-
 ### 🌌 THE DEFINITIVE ENGINEERING MASTERCLASS
 *Elektrik-Elektronik Mühendisliği Ansiklopedisi*
 
